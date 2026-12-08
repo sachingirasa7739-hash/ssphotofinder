@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://ss-photo-finder-by-sachin-photographer-1028994190828.asia-southeast1.run.app/$1"
+    }
+  ]
+}
